@@ -1,0 +1,8 @@
+0,Default,Classic blue and white theme
+1,Dark Mode,Sleek dark theme with neon accents
+2,Ocean,Deep blue oceanic color palette
+3,Forest,Fresh green nature-inspired theme
+4,Sunset,Warm orange and purple colors
+5,Neon,Bright neon cyberpunk style
+6,Cherry Blossom,Soft pink and white theme
+7,Midnight,Deep purple and blue night theme

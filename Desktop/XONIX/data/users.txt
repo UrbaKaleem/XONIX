@@ -1,0 +1,8 @@
+1,zain,zain@gmail.com,1234,50,2
+2,amna,amna@gmail.com,pass123,120,5
+3,ali,ali@yahoo.com,hello,80,1
+4,amnazainab,amnaj@gmail.com,amna,0,0
+5,amnazainab22,amna@gmail.com,0c89b4be5089f9b6,0,0,0,0,0
+6,urba,urba13@gmail.com,3636a3550dd71903,0,0,0,0,0
+7,ubexxd,jsksd@gmail.com,80c279abe037bdfd,0,0,0,0,0
+8,hashir,sjs@gmail.com,80c279abe037bdfd,0,0,0,0,0
